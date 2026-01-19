@@ -1,0 +1,2 @@
+# Histopathological-image---based-lung-cancer-classification
+This project presents an automated lung cancer classification system using histopathological images. It includes image preprocessing, texture feature extraction, and metaheuristic optimization for optimal feature selection. Machine learning classifiers are applied to improve accuracy, reduce complexity, and support reliable lung cancer diagnosis.
